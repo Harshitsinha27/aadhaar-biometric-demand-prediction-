@@ -10,6 +10,11 @@ st.set_page_config(
     layout="wide"
 )
 
+import pandas as pd
+
+url = "https://drive.google.com/uc?export=download&id=1Ofxz3mmtymb2tHDWZjwHDPP1_hfdm7e-"
+
+df = pd.read_csv(url)
 
 # ---------- Cached loaders (avoid re-reading file/model on every rerun) ----------
 @st.cache_data
