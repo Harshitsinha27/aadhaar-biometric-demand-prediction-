@@ -24,6 +24,8 @@ This project predicts the demand for Aadhaar biometric updates using a Random Fo
 - Random Forest Regressor
 - Prediction Accuracy: ~87%
 
+
+https://aadhaar-biometric-demand-prediction.streamlit.app/ 
 ## How to Run
 
 ```bash
