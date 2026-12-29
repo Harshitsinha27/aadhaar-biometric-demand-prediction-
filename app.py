@@ -6,9 +6,7 @@ import plotly.graph_objects as go
 
 import pandas as pd
 
-url = "https://drive.google.com/uc?export=download&id=1Ofxz3mmtymb2tHDWZjwHDPP1_hfdm7e-"
 
-df = pd.read_csv(url)
 
 
 st.set_page_config(
